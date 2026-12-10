@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mimi Brown — AI Vibe Lab | Rapid Prototyping &amp; AI Systems</title>
+  <meta
+    name="description"
+    content="Portfolio of Mimi Brown (AI Vibe Lab): shipping resilient AI systems, interactive web apps, agentic workflows, and rapid prototypes from Atlanta, GA."
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-sky-500/30 selection:text-sky-200">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 border-b border-zinc-900 bg-zinc-950/85 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <a href="#top" class="font-mono text-sm font-semibold tracking-wider text-white hover:text-sky-400 transition">
+        &gt;_ AI_VIBE_LAB
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm text-zinc-400">
+        <a href="#work" class="hover:text-white transition">Work</a>
+        <a href="#capabilities" class="hover:text-white transition">Capabilities</a>
+        <a href="#about" class="hover:text-white transition">About</a>
+      </nav>
+
+      <a
+        href="#contact"
+        class="rounded-lg bg-white px-4 py-2 text-xs sm:text-sm font-semibold text-zinc-950 hover:bg-zinc-200 transition"
+      >
+        Get in Touch
+      </a>
+    </div>
+  </header>
+
+  <main id="top" class="mx-auto max-w-6xl px-6">
+    <!-- Hero -->
+    <section class="py-20 md:py-28 border-b border-zinc-900">
+      <div class="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/70 px-3.5 py-1.5 text-xs font-mono text-sky-400 mb-6">
+        <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+        Available for select builds, consulting &amp; engineering roles
+      </div>
+
+      <h1 class="max-w-4xl text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white leading-[1.08]">
+        Shipping resilient AI systems, web apps, and interactive experiences.
+      </h1>
+
+      <p class="mt-6 max-w-2xl text-base sm:text-lg text-zinc-400 leading-relaxed">
+        Built by <strong class="font-medium text-zinc-200">Mimi Brown</strong> in Atlanta—turning complex workflows into fast, production-ready software, from geospatial reporting tools and interactive canvases to autonomous monitoring and token telemetry.
+      </p>
+
+      <div class="mt-8 flex flex-wrap items-center gap-4">
+        <a
+          href="#work"
+          class="inline-flex items-center justify-center rounded-lg bg-sky-400 px-5 py-3 text-sm font-semibold text-zinc-950 hover:bg-sky-300 transition"
+        >
+          Explore Featured Work
+        </a>
+        <a
+          href="https://github.com/violettesnow"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center rounded-lg border border-zinc-800 bg-zinc-900/70 px-5 py-3 text-sm font-medium text-zinc-200 hover:border-zinc-700 hover:text-white transition"
+        >
+          GitHub Profile ↗
+        </a>
+      </div>
+    </section>
+
+    <!-- Selected Projects -->
+    <section id="work" class="py-20 border-b border-zinc-900">
+      <div class="mb-10">
+        <p class="font-mono text-xs uppercase tracking-widest text-sky-400 mb-2">
+          Selected Projects
+        </p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white">
+          Shipped Prototypes &amp; Systems
+        </h2>
+        <p class="mt-2 text-zinc-400">
+          End-to-end architecture, interactive UI/UX, and rapid deployment.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- 01: WayPoint -->
+        <article class="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6 flex flex-col justify-between hover:border-zinc-700 transition">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-sky-400 mb-3">
+              <span>01 / GEOSPATIAL &amp; AGENTS</span>
+              <a href="https://github.com/violettesnow" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-white transition">
+                Live Demo ↗
+              </a>
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-2">
+              WayPoint — Urban Wildlife Corridor
+            </h3>
+            <p class="text-sm text-zinc-400 leading-relaxed mb-5">
+              Geospatial reporting and mapping platform pairing multimodal Gemini triage with vector search so residents, researchers, and wildlife teams can log sightings, track corridor activity, and coordinate response.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-mono text-zinc-300">
+            <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 border border-zinc-700/60">Node.js</span>
+            <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 border border-zinc-700/60">Gemini API</span>
+            <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 border border-zinc-700/60">MongoDB Atlas</span>
+            <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 border border-zinc-700/60">Elasticsearch MCP</span>
+          </div>
+        </article>
+
+        <!-- 02: Interactive Screen Control / Nebula Flow -->
+        <article class="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6 flex flex-col justify-between hover:border-zinc-700 transition">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-sky-400 mb-3">
+              <span>02 / INTERACTIVE MOTION</span>
+              <a href="https://nebula-flow.ai.studio" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-white transition">
+                Launch App ↗
+              </a>
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-2">
+              Nebula Flow — Interactive Kinetic Canvas
+            </h3>
+            <p class="text-sm text-zinc-400 leading-relaxed mb-5">
+              Hands-on browser experience where users directly grab, spin, and shape glowing visuals on screen with responsive momentum, tactile physics, and fluid real-time feedback.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-mono text-zinc-300">
+            <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 border border-zinc-700/60">Google AI Studio</span>
+            <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 border border-zinc-700/60">Interactive Canvas</span>
+            <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 border border-zinc-700/60">Motion Physics</span>
+          </div>
+        </article>
+
+        <!-- 03: GuardRail-VM -->
+        <article class="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6 flex flex-col justify-between hover:border-zinc-700 transition">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-sky-400 mb-3">
+              <span>03 / RELIABILITY &amp; OPS</span>
+              <a href="https://github.com/violettesnow" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-white transition">
+                Case Study ↗
+              </a>
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-2">
+              GuardRail-VM — Deterministic State Monitor
+            </h3>
+            <p class="text-sm text-zinc-400 leading-relaxed mb-5">
+              Autonomous reliability and agent-monitoring system enforcing deterministic three-state transitions (Healthy, Degraded, Critical) with automated runbook recovery and strict secret isolation.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-mono text-zinc-300">
+            <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 border border-zinc-700/60">TypeScript</span>
+            <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 border border-zinc-700/60">Python</span>
+            <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 border border-zinc-700/60">State Machines</span>
+          </div>
+        </article>
+
+        <!-- 04: Tokenomix -->
+        <article class="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6 flex flex-col justify-between hover:border-zinc-700 transition">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-sky-400 mb-3">
+              <span>04 / FINOPS &amp; TELEMETRY</span>
+              <a href="https://tokenomix.dev" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-white transition">
+                Live App ↗
+              </a>
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-2">
+              Tokenomix — Token Economics Tracker
+            </h3>
+            <p class="text-sm text-zinc-400 leading-relaxed mb-5">
+              Cost-tracking and model-routing utility measuring token burn, latency, and efficiency across multi-provider LLM pipelines so builders can keep AI runs fast and predictable.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-mono text-zinc-300">
+            <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 border border-zinc-700/60">Next.js</span>
+            <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 border border-zinc-700/60">OpenRouter</span>
+            <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 border border-zinc-700/60">Tailwind CSS</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section id="capabilities" class="py-20 border-b border-zinc-900">
+      <div class="mb-10">
+        <p class="font-mono text-xs uppercase tracking-widest text-sky-400 mb-2">
+          What I Do
+        </p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white">
+          Core Capabilities
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-zinc-800/90 bg-zinc-900/40 p-6">
+          <h3 class="text-lg font-semibold text-white mb-2">Rapid Prototyping</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Zero-to-one MVP builds in days, not months. Working applications ready for live demos, user testing, and stakeholder review.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-zinc-800/90 bg-zinc-900/40 p-6">
+          <h3 class="text-lg font-semibold text-white mb-2">Agentic Workflows</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Deterministic multi-step AI pipelines, local-first model orchestration, MCP integrations, and practical operational automation.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-zinc-800/90 bg-zinc-900/40 p-6">
+          <h3 class="text-lg font-semibold text-white mb-2">Design &amp; Creative Tech</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Clean landing pages, visual identity, interactive web graphics, and AI-assisted media workflows built to feel intuitive.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Contact -->
+    <section id="about" class="py-20">
+      <div id="contact" class="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-8 sm:p-12">
+        <p class="font-mono text-xs uppercase tracking-widest text-sky-400 mb-3">
+          Let&apos;s Build — Mimi Brown · AI Vibe Lab
+        </p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">
+          Have a project or role in mind?
+        </h2>
+      <p class="mt-3 text-base sm:text-lg text-zinc-400 max-w-2xl leading-relaxed">
+          Whether you need a forward-deployed engineer to untangle a workflow, a rapid prototype, an automated system, or a hands-on builder on your team, reach out directly with what you are working on.
+        </p>
+
+        <div class="mb-8 space-y-1.5 text-sm text-zinc-300">
+          <p><span class="font-mono text-zinc-500">Contact:</span> Mimi Brown (AI Vibe Lab)</p>
+          <p><span class="font-mono text-zinc-500">Email:</span> <a href="mailto:hello@aivibelab.dev" class="text-sky-400 hover:underline">hello@aivibelab.dev</a></p>
+          <p><span class="font-mono text-zinc-500">Phone:</span> <a href="tel:+17704552567" class="text-sky-400 hover:underline">(770) 455-2567</a></p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <a
+            href="mailto:hello@aivibelab.dev"
+            class="inline-flex items-center justify-center rounded-lg bg-white px-5 py-3 text-sm font-semibold text-zinc-950 hover:bg-zinc-200 transition"
+          >
+            hello@aivibelab.dev
+          </a>
+          <a
+            href="tel:+17704552567"
+            class="inline-flex items-center justify-center rounded-lg border border-zinc-700 bg-zinc-950/70 px-5 py-3 text-sm font-medium text-zinc-200 hover:border-zinc-500 hover:text-white transition"
+          >
+            Call (770) 455-2567
+          </a>
+          <a
+            href="https://x.com/aivibelab"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center rounded-lg border border-zinc-700 bg-zinc-950/70 px-5 py-3 text-sm font-medium text-zinc-200 hover:border-zinc-500 hover:text-white transition"
+          >
+            X / @aivibelab
+          </a>
+          <a
+            href="https://github.com/violettesnow"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center rounded-lg border border-zinc-700 bg-zinc-950/70 px-5 py-3 text-sm font-medium text-zinc-200 hover:border-zinc-500 hover:text-white transition"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center rounded-lg border border-zinc-700 bg-zinc-950/70 px-5 py-3 text-sm font-medium text-zinc-200 hover:border-zinc-500 hover:text-white transition"
+          >
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <footer class="mt-14 pt-8 border-t border-zinc-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+        <p>© 2026 Mimi Brown · AI Vibe Lab. All rights reserved.</p>
+        <p class="font-mono">Built with HTML &amp; Tailwind CSS</p>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
